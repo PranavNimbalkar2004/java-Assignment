@@ -1,0 +1,18 @@
+
+//22.	Write a program that accepts a number and count the number of digits in given number. 
+
+
+import java.util.Scanner;
+public class printCountOFDigit{
+   public static void main(String[] args){
+	int n,r,cnt=0;
+	Scanner sc = new Sacnner(System.in);
+	System.out.println("Enter a No :");
+ 	while(n>0){
+	   r=n%10;
+	   cnt++;
+	   n=n/10;
+	}
+	System.out.println("Count : "+cnt);
+    }
+}
